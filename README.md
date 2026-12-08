@@ -90,8 +90,8 @@ jobs:
   ci:
     uses: NorseArchitecture/.github/.github/workflows/ci-build-test.yml@master
     with:
-      minimum_coverage: 80   # optional; org floor is 0.1% (temporarily lowered until
-                              # the ASP.NET Identity template is out of Yggdrasil)
+      minimum_coverage: 80   # optional; org floor is 25% branch coverage, raised
+                              # automatically when the input is lower
 ```
 
 ## Soundtrack: Fall Through Ginnungagap
