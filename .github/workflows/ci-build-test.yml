@@ -94,7 +94,7 @@ jobs:
       - name: Enforce branch coverage threshold
         run: |
           BRANCH=$(jq '.summary.branchcoverage // 100' ./coverage-report/Summary.json)
-          FLOOR=0.1
+          FLOOR=25
           REALM=${{ inputs.minimum_coverage }}
           THRESHOLD=$(echo "$FLOOR $REALM" | awk '{print ($1 > $2) ? $1 : $2}')
           echo "Branch coverage: ${BRANCH}%  |  Required: ${THRESHOLD}%  (floor: ${FLOOR}%, realm: ${REALM}%)"
